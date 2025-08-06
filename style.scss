@@ -1,0 +1,46 @@
+*{
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+
+$bg-color: #bb66ff;
+$font-aile: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+$font-olcu: 1.2rem;
+$font-color: #333;
+$nav-bg-color: #007bff;
+$my-border: 2px solid #ddd;
+$banner-bg-color: #0056b3;
+$button-bg-color: #28a745;
+$lightColor: #f8f9fa;
+
+
+body{
+background-color: $bg-color;
+font-family: $font-aile;
+font-size: $font-olcu;
+color: $font-color;
+}
+
+/* ---------------------------------- */
+/*               HEADER               */    
+/* ---------------------------------- */
+
+header{
+    background-color: $nav-bg-color;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+
+    img{
+        width: 80px;
+        border: $my-border;
+        padding: 5px;
+        border-radius: 10px;
+    }
+
+    ul{
+        
+    }
+}
