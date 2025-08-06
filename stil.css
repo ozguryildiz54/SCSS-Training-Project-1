@@ -1,6 +1,6 @@
 * {
-  margin: 0px;
-  padding: 0px;
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
@@ -26,6 +26,183 @@ header img {
   border: 2px solid #ddd;
   padding: 5px;
   border-radius: 10px;
+}
+header ul {
+  list-style-type: none;
+}
+header ul li {
+  display: inline-block;
+  padding: 0.5rem;
+}
+header ul li:hover {
+  text-decoration: underline;
+}
+header ul li a {
+  color: white;
+  text-decoration: none;
+}
+header ul li a:hover {
+  color: #28a745;
+}
+
+/* ---------------------------------- */
+/*               BANNER                */
+/* ---------------------------------- */
+.banner {
+  background-color: #0056b3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  color: white;
+  line-height: 1.5;
+}
+.banner img {
+  width: 30%;
+  max-width: 400px;
+  min-width: 250px;
+}
+.banner aside button {
+  background-color: #28a745;
+  padding: 0.75rem 2rem;
+  border: none;
+  margin-top: 1rem;
+  margin-left: 0.5rem;
+  color: #f8f9fa;
+  font-weight: bold;
+  border-radius: 10px;
+}
+.banner aside button:hover {
+  background-color: rgb(25.2173913043, 105.2826086957, 43.5);
+  transform: scale(0.9);
+}
+
+/* ---------------------------------- */
+/*               CARDS                */
+/* ---------------------------------- */
+.cards {
+  display: flex;
+  gap: 3rem;
+  padding: 1rem;
+}
+
+.card1 {
+  background-color: green;
+  width: 25%;
+  height: 25rem;
+  border-radius: 3rem;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card2 {
+  background-color: blue;
+  width: 25%;
+  height: 25rem;
+  border-radius: 3rem;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card3 {
+  background-color: yellow;
+  width: 25%;
+  height: 25rem;
+  border-radius: 3rem;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card4 {
+  background-color: pink;
+  width: 25%;
+  height: 25rem;
+  border-radius: 3rem;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------------------------------- */
+/*               ARTICLES             */
+/* ---------------------------------- */
+.articles {
+  display: flex;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.article1, .article2 {
+  background-color: gray;
+  width: 50%;
+  height: 10rem;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f8f9fa;
+}
+
+.article2 {
+  background-color: darksalmon;
+  color: chartreuse;
+  font-size: 5rem;
+}
+
+/* ---------------------------------- */
+/*               FOOTER                */
+/* ---------------------------------- */
+footer p {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: blue;
+  color: gray;
+  font-size: 4rem;
+}
+footer .social-icons {
+  display: flex;
+  height: 10rem;
+  justify-content: center;
+  text-align: center;
+}
+footer .social-icons .social1 {
+  width: 20%;
+  background-color: #b300b3;
+  font-size: 1rem;
+  color: white;
+}
+footer .social-icons .social2 {
+  width: 20%;
+  background-color: #e600e6;
+  font-size: 2rem;
+  color: blue;
+}
+footer .social-icons .social3 {
+  width: 20%;
+  background-color: #ff1aff;
+  font-size: 3rem;
+  color: red;
+}
+footer .social-icons .social4 {
+  width: 20%;
+  background-color: #ff4dff;
+  font-size: 4rem;
+  color: green;
+}
+footer .social-icons .social5 {
+  width: 20%;
+  background-color: #ff80ff;
+  font-size: 5rem;
+  color: orange;
 }
 
 /*# sourceMappingURL=stil.css.map */

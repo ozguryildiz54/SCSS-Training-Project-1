@@ -1,8 +1,12 @@
+@use "sass:color";
+
 *{
-margin: 0px;
-padding: 0px;
+margin: 0;
+padding: 0;
 box-sizing: border-box;
 }
+
+
 
 $bg-color: #bb66ff;
 $font-aile: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
@@ -15,7 +19,7 @@ $button-bg-color: #28a745;
 $lightColor: #f8f9fa;
 
 
-body{
+body {
 background-color: $bg-color;
 font-family: $font-aile;
 font-size: $font-olcu;
@@ -26,21 +30,181 @@ color: $font-color;
 /*               HEADER               */    
 /* ---------------------------------- */
 
-header{
+header {
     background-color: $nav-bg-color;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 1rem;
 
-    img{
+    img {
         width: 80px;
         border: $my-border;
         padding: 5px;
         border-radius: 10px;
     }
 
-    ul{
-        
+    ul {
+        list-style-type: none;
+        li {
+            display: inline-block;
+            padding: 0.5rem;
+            &:hover {
+                text-decoration: underline;
+            }
+            a {
+                color: white;
+                text-decoration: none;
+                &:hover {
+                    color:$button-bg-color;
+                }
+            }
+        }
     }
 }
+
+/* ---------------------------------- */
+/*               BANNER                */       
+/* ---------------------------------- */
+
+.banner {
+    background-color: $banner-bg-color;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    color: white;
+    line-height: 1.5;
+
+    img{
+        width: 30%;
+        max-width: 400px;
+        min-width: 250px;
+    }
+
+    aside {
+        button {
+            background-color: $button-bg-color;
+            padding: 0.75rem 2rem;
+            border: none;
+            margin-top: 1rem;
+            margin-left: 0.5rem;
+            color: $lightColor;
+            font-weight: bold;
+            border-radius: 10px;
+            &:hover{
+                background-color: color.adjust($button-bg-color, $lightness: -15%);
+                transform: scale(0.9);
+            }
+            
+        }
+    }
+}
+
+    /* ---------------------------------- */
+    /*               CARDS                */
+    /* ---------------------------------- */
+
+
+    @mixin kutu($cardRengi,$yaziRenk){
+        background-color: $cardRengi;
+        width: 25%;
+        height: 25rem;
+        border-radius: 3rem;
+        color: $yaziRenk;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .cards{
+        display: flex;
+        gap: 3rem;
+        padding: 1rem;
+    }
+
+    .card1{
+        @include kutu(green, white);
+    }
+    .card2{
+        @include kutu( blue, white);
+    }
+    .card3{
+        @include kutu(yellow, black);
+    }
+    .card4{
+        @include kutu(pink, black);
+    }
+
+    /* ---------------------------------- */
+    /*               ARTICLES             */        
+    /* ---------------------------------- */
+
+    .articles{
+        display: flex;
+        padding: 1rem;
+        gap: 1rem;
+    }
+    .article1{
+        background-color: gray;
+        width: 50%;
+        height: 10rem;
+        border-radius: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: $lightColor;
+    }
+    .article2{
+        @extend .article1;
+        background-color: darksalmon;
+        color: chartreuse;
+        font-size: 5rem;
+    
+    }
+
+    /* ---------------------------------- */
+    /*               FOOTER                */   
+    /* ---------------------------------- */
+
+   
+    footer{
+         $tema: 2;
+        p{
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        
+            @if $tema == 1 {
+                background-color: red;
+                color: yellow;
+                font-size: 3rem;
+            } @else if $tema == 2 {
+                background-color:blue;
+                color:gray;
+                font-size: 4rem
+            } @else{
+                background-color: pink;
+                color: green;
+                font-size: 2rem
+            }
+        }
+
+        .social-icons{
+            display: flex;
+            height: 10rem;
+            $yaziColor: white, blue, red, green, orange;
+            justify-content: center;
+            text-align: center;
+            @for $i from 1 through 5{
+                .social#{$i}{
+                    width: 20%;
+                    background-color: lighten(purple, $i*10);
+
+                    font-size: 1rem * $i;
+                    color:nth($yaziColor, $i);
+                }
+            }
+        }
+    }
